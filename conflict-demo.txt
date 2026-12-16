@@ -1,1 +1,1 @@
-This is the content from branch TWO.
+This is the final resolved content.
